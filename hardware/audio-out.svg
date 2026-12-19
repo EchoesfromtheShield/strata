@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="394" viewBox="0 0 480 394" role="img" aria-labelledby="title description">
+  <title id="title">STRATA audio output · slot 1</title>
+  <desc id="description">Slot 1 AX22-0002 to Adafruit TLV320DAC3100 breakout 6309. Pin 1 G to GND, pin 2 VIN at nominal 3.3 V to VIN, pin 9 SDA on GPIO10 to SDA, pin 10 SCL on GPIO11 to SCL, pin 4 D1 on GPIO3 to WSEL, pin 8 CK on GPIO14 to BCK, pin 6 SI on GPIO12 to DIN, and pin 5 D2 on GPIO2 to RST. Stereo headphones connect to the breakout's 3.5 mm jack.</desc>
+  <style>
+    text { fill: #fff; font-family: Arial, sans-serif; }
+    .title { font-size: 30px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 700; }
+    .note { font-size: 15px; }
+    .pin { font-size: 17px; font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    .line { fill: none; stroke: #fff; stroke-width: 1.5; stroke-linecap: round; }
+  </style>
+
+  <rect width="480" height="394" fill="#000"/>
+  <text x="30" y="52" class="title">Audio out · Slot 1</text>
+  <path class="line" d="M30 72H450"/>
+
+  <text x="30" y="106" class="label">AX22-0002</text>
+  <text x="319" y="106" class="label">Adafruit 6309</text>
+  <g class="pin">
+    <text x="30" y="143">1  G</text>
+    <text x="30" y="170">2  VIN</text>
+    <text x="30" y="197">9  SDA / GPIO10</text>
+    <text x="30" y="224">10 SCL / GPIO11</text>
+    <text x="30" y="251">4  D1  / GPIO3</text>
+    <text x="30" y="278">8  CK  / GPIO14</text>
+    <text x="30" y="305">6  SI  / GPIO12</text>
+    <text x="30" y="332">5  D2  / GPIO2</text>
+    <text x="319" y="143">GND</text>
+    <text x="319" y="170">VIN</text>
+    <text x="319" y="197">SDA</text>
+    <text x="319" y="224">SCL</text>
+    <text x="319" y="251">WSEL</text>
+    <text x="319" y="278">BCK</text>
+    <text x="319" y="305">DIN</text>
+    <text x="319" y="332">RST</text>
+  </g>
+  <path class="line" d="M213 137H302 M213 164H302 M213 191H302 M213 218H302 M213 245H302 M213 272H302 M213 299H302 M213 326H302"/>
+
+  <text x="30" y="367" class="note">VIN · nominal 3.3 V</text>
+  <text x="450" y="367" class="note" text-anchor="end">3.5 mm stereo jack</text>
+</svg>

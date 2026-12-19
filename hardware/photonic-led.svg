@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="274" viewBox="0 0 480 274" role="img" aria-labelledby="title description">
+  <title id="title">STRATA Photonic Organ · slot 4</title>
+  <desc id="description">On the slot 4 AX22-0002 perfboard, pin 3 pad A (GPIO1) connects through a 220 ohm, 1 percent series resistor to the anode of a 5 mm through-hole LED. The cathode returns to pin 1 pad G.</desc>
+  <style>
+    text { fill: #fff; font-family: Arial, sans-serif; }
+    .title { font-size: 30px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 700; }
+    .note { font-size: 16px; }
+    .pin { font-size: 17px; font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    .line { fill: none; stroke: #fff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <rect width="480" height="274" fill="#000"/>
+  <text x="30" y="52" class="title">Photonic Organ · Slot 4</text>
+  <path class="line" d="M30 72H450"/>
+
+  <text x="30" y="106" class="label">AX22-0002</text>
+  <g class="line">
+    <path d="M35 185H139 M222 185H291 M326 185H445"/>
+    <rect x="139" y="176" width="83" height="18"/>
+    <path d="M291 171V199L319 185Z M326 171V199"/>
+    <path d="M303 164l14-17 m-8 1 8-1v8 m1 11 14-17 m-8 1 8-1v8"/>
+  </g>
+  <circle cx="35" cy="185" r="3" fill="#fff"/>
+  <circle cx="445" cy="185" r="3" fill="#fff"/>
+  <text x="181" y="160" class="label" text-anchor="middle">220 Ω ±1%</text>
+  <text x="30" y="219" class="pin">3 A / GPIO1</text>
+  <text x="450" y="219" class="pin" text-anchor="end">1 G / GND</text>
+  <text x="286" y="215" class="note" text-anchor="end">+</text>
+  <text x="331" y="215" class="note">−</text>
+  <text x="309" y="245" class="note" text-anchor="middle">5 mm LED</text>
+</svg>
