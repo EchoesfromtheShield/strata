@@ -31,8 +31,6 @@ Connect pad A to the LED anode through the 220 Ω ±1% series resistor. Return t
 2. Install **Adafruit TLV320 I2S 1.0.0**, **Adafruit BusIO 1.17.4** and **Adafruit NeoPixel 1.15.5**. [TLV320 library setup](https://learn.adafruit.com/adafruit-tlv320dac3100-i2s-dac/arduino)
 3. Open the [firmware sketch](firmware/STRATA_v0_5_2_Protected_Death_Tails/STRATA_v0_5_2_Protected_Death_Tails.ino). Select **Axiometa Genesis Mini** (`esp32:esp32:axiometa_genesis_mini`) and the port that appears when you connect the board with a USB data cable. Use the board defaults, including **Hardware CDC and JTAG**, **USB CDC On Boot** enabled, **Default 4MB with spiffs** and **Erase All Flash Before Sketch Upload** disabled.
 4. Click **Verify**, then **Upload**. Use the normal upload operation so the uploader writes the firmware regions only.
-5. Open Serial Monitor at **115200 baud** and reset the board with the light sensor uncovered under normal room lighting. Look for `STRATA v0.5.2`, `LIGHT BASELINE` and `READY`. Turn down the listening level before checking both audio channels.
-
-The original sketch was compiled with Arduino CLI 1.6.1 and flashed to a Genesis Mini. The board reported `STRATA v0.5.2`, completed light calibration and began normal runtime diagnostics.
+5. Open Serial Monitor at **115200 baud** and reset the board with the light sensor uncovered under normal room lighting. Look for `STRATA v0.5.2`, `LIGHT BASELINE` and `READY`.
 
 Source SHA-256 `1402d5534ce0845a19803fe7e3d36321d445fa78102d1873dd0b827486d3dd93`.
